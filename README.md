@@ -17,6 +17,6 @@ magic, and letting the work speak louder than the name behind it.
 
 &nbsp;
 
-💬 &nbsp; [LinkedIn](https://www.linkedin.com/in/hidden-wand-22418b416) · [Instagram](https://www.instagram.com/hidden_wand/) · [YouTube](https://www.youtube.com/@Hidden-Wand)
+💬 &nbsp; [LinkedIn](https://www.linkedin.com/in/hidden-wand-22418b416)
 
 <sub>· I solemnly swear I am up to no good ·</sub>
